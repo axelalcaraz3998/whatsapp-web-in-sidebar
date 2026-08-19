@@ -1,0 +1,15 @@
+{
+  "categories": ["tabs", "social-communication"],
+  "description": {
+    "en-US": "Adds WhatsApp Web to the sidebar."
+  },
+  "homepage": {
+    "en-US": "https://github.com/axelalcaraz3998/whatsapp-web-in-sidebar/"
+  },
+  "name": { "en-US": "WhatsApp Web in Sidebar" },
+  "requires_payment": false,
+  "summary": {
+    "en-US": "Adds WhatsApp Web to the sidebar."
+  },
+  "version": { "license": "MIT" }
+}
